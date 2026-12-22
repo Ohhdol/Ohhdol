@@ -27,8 +27,7 @@
 ![](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ### Fun facts
-- Former student athlete who still loves fitness
-- I love traveling and photography
+- Former student athlete, fitness lover
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/seokjun-oh/) · seokjn.oh@gmail.com
