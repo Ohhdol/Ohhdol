@@ -6,7 +6,7 @@
 
 ### Experience
 - Presales Intern, SAP Korea Value Advisory & APAC Business AI (25.07 ~ 26.07)
-- Co-founder, Business Development, AIPS (23.04 ~ 24.09)
+- Co-founder, Business Development, AIPS, LLM acceleration startup (23.04 ~ 24.09)
 - Business Development Intern, i-NETBANK (22.01 ~ 22.02)
 
 ### Education
