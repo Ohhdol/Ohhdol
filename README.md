@@ -30,4 +30,4 @@ I'm a student at Korea University Business School with a strong interest in tech
 ![](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ### 📫 Contact
-seokjn.oh@gmail.com
+[LinkedIn](https://www.linkedin.com/in/seokjun-oh/) · seokjn.oh@gmail.com
