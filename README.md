@@ -2,7 +2,7 @@
 
 ### Projects
 
-- **Financial Data Extractor**, *Desktop tool that turns multi-year financial statements into report-ready Excel workbooks* (26.07 ~ 26.09)
+- [SAP Financial Data Extractor](https://github.com/Ohhdol/financial-data-extractor), *Pulls multi-year financials from DART and SEC EDGAR into report-ready Excel with 20+ KPIs, plus a rule-based YAML mapping that drafts SAP value proposition sheets* (26.04 ~ 26.07)
 
 ### Experience
 - Presales Intern, SAP Korea Value Advisory & APAC Business AI (25.07 ~ 26.07)
@@ -19,7 +19,7 @@
 ![](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![](https://img.shields.io/badge/SAP_BTP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+![](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
 ![](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ### Tools
