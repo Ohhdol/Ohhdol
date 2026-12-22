@@ -27,7 +27,7 @@
 ![](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ### Fun facts
-- Former student athlete. These days: lifting and boxing
+- Love all things fitness (currently into lifting and boxing). Was a former student athlete
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/seokjun-oh/) · seokjn.oh@gmail.com
