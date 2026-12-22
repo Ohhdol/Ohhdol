@@ -2,7 +2,7 @@
 
 ### Projects
 
-- [SAP Financial Data Extractor](https://github.com/Ohhdol/financial-data-extractor), *Pulls multi-year financials from DART and SEC EDGAR into report-ready Excel with 20+ KPIs, plus a rule-based YAML mapping that drafts SAP value proposition sheets* (26.04 ~ 26.07)
+- [SAP Financial Data Extractor](https://github.com/Ohhdol/sap-financial-data-extractor), *Pulls multi-year financials from DART and SEC EDGAR into report-ready Excel with 20+ KPIs, plus a rule-based YAML mapping that drafts SAP value proposition sheets* (26.04 ~ 26.07)
 
 ### Experience
 - Presales Intern, SAP Korea Value Advisory & APAC Business AI (25.07 ~ 26.07)
@@ -25,6 +25,10 @@
 ### Tools
 ![](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+### Fun facts
+- Former student athlete who still loves fitness
+- I love traveling and photography
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/seokjun-oh/) · seokjn.oh@gmail.com
