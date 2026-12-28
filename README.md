@@ -2,6 +2,7 @@
 
 ### Projects
 
+- [Photo Cleanup](https://github.com/Ohhdol/photo-cleanup), *Free Mac app that finds duplicate, similar and blurry photos without uploading them, plus an optional AI chat that turns plain-language requests into new filters* (26.12)
 - [SAP Financial Data Extractor](https://github.com/Ohhdol/sap-financial-data-extractor), *Pulls multi-year financials from DART and SEC EDGAR into report-ready Excel with 20+ KPIs, plus a rule-based YAML mapping that drafts SAP value proposition sheets* (26.04 ~ 26.07)
 
 ### Experience
