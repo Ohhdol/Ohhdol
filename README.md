@@ -3,7 +3,7 @@
 ### Projects
 
 - [Photo Cleanup](https://github.com/Ohhdol/photo-cleanup), *Free Mac app that finds duplicate, similar and blurry photos without uploading them, plus an optional AI chat that turns plain-language requests into new filters* (26.12)
-- Finance Insights Agent, *Internal prototype co-developed with a colleague at SAP Korea: an AI agent that answers plain-language questions about company financials and uploaded documents, built with React, FastAPI, SAP HANA Cloud and GPT-4o through SAP AI Core. Code is private* (26.06 ~ 26.07)
+- Finance Insights Agent, *AI agent co-developed with a colleague at SAP Korea that answers plain-language questions about company financials and uploaded documents, built with React, SAP HANA Cloud and GPT-4o through SAP AI Core. Code is private* (26.04 ~ 26.07)
 - [Should I Buy This Stock?](https://agensi.io/skills/should-i-buy-this-stock-get-a-clear-verdict), *Free skill on the Agensi marketplace, built separately on the same idea: ask about a US stock and get a plain-English, rule-based verdict from SEC filings, with Excel export* (26.12)
 
 ### Experience
@@ -20,7 +20,6 @@
 ![](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
 ![](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
