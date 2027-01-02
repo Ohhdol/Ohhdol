@@ -3,7 +3,7 @@
 ### Projects
 
 - [Photo Cleanup](https://github.com/Ohhdol/photo-cleanup), *Free Mac app that finds duplicate, similar and blurry photos without uploading them, plus an optional AI chat that turns plain-language requests into new filters* (26.12)
-- Finance Insights Agent, *Internal AI agent co-developed with a colleague at SAP Korea that answers presales questions about clients' public financials and uploaded documents, built with React, SAP HANA Cloud and GPT-4o through SAP AI Core. Code is private* (26.04 ~ 26.07)
+- Finance Insights Agent, *Internal AI agent co-developed with a SAP colleague that answers presales questions about clients' public financials and uploaded documents, built with React, SAP HANA Cloud and GPT-4o through SAP AI Core. Code is private* (26.04 ~ 26.07)
 - [Should I Buy This Stock?](https://agensi.io/skills/should-i-buy-this-stock-get-a-clear-verdict), *Free Agensi skill giving plain-English verdicts on US stocks from SEC filings* (26.12)
 
 ### Experience
